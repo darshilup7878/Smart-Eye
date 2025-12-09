@@ -95,4 +95,4 @@ This project is licensed under the MIT License.
 
 ---
 
-**Developed by Bacancy | Smart Eye Division**
+**Developed by Smart Eye Division**

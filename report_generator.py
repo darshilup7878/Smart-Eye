@@ -123,7 +123,7 @@ def generate_pdf_report(output_dir, user_id, video_name, processing_start_time, 
         info_data = [
             ['User ID:', user_id],
             ['Prepared for:', 'ABC Construction'],
-            ['Prepared By:', 'Bacancy | Smart Eye Division'],
+            ['Prepared By:', 'Smart Eye Division'],
             ['Analysis Date:', datetime.now().strftime('%Y-%m-%d %H:%M:%S')]
         ]
         y_pos = 0.85
